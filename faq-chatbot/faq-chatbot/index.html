@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ Chatbot – NLP Powered</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="header">
+      <div class="avatar"><i class="ti ti-robot"></i></div>
+      <div class="info">
+        <h2>FAQ Assistant</h2>
+        <p><span class="status-dot"></span>Online · NLP-powered</p>
+      </div>
+    </div>
+
+    <div id="topic-bar">
+      <button class="topic-pill active" data-topic="all">All topics</button>
+      <button class="topic-pill" data-topic="account">Account</button>
+      <button class="topic-pill" data-topic="billing">Billing</button>
+      <button class="topic-pill" data-topic="shipping">Shipping</button>
+      <button class="topic-pill" data-topic="product">Product</button>
+      <button class="topic-pill" data-topic="returns">Returns</button>
+      <button class="topic-pill" data-topic="support">Support</button>
+    </div>
+
+    <div id="messages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+
+    <div id="input-area">
+      <textarea id="user-input" placeholder="Ask me anything…" rows="1" aria-label="Type your question"></textarea>
+      <button id="send-btn" aria-label="Send message">
+        <i class="ti ti-send"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="faq-data.js"></script>
+  <script src="nlp.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>
